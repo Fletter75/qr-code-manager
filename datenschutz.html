@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Datenschutzerklärung – QR-Code Manager</title>
+	<style>
+		:root {
+			--bg: #ffffff;
+			--text: #1c1c1e;
+			--muted: #48484a;
+			--accent: #007aff;
+			--border: #d1d1d6;
+		}
+		@media (prefers-color-scheme: dark) {
+			:root {
+				--bg: #000000;
+				--text: #f2f2f7;
+				--muted: #aeaeb2;
+				--accent: #0a84ff;
+				--border: #38383a;
+			}
+		}
+		body {
+			font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+			line-height: 1.6;
+			color: var(--text);
+			background-color: var(--bg);
+			max-width: 760px;
+			margin: 0 auto;
+			padding: 32px 20px 60px 20px;
+		}
+		h1 {
+			font-size: 26px;
+			margin-bottom: 6px;
+		}
+		.subtitle {
+			color: var(--muted);
+			font-size: 14px;
+			margin-bottom: 32px;
+		}
+		h2 {
+			font-size: 18px;
+			color: var(--accent);
+			margin-top: 28px;
+			padding-bottom: 6px;
+			border-bottom: 1px solid var(--border);
+		}
+		p, li {
+			font-size: 15px;
+		}
+		ul {
+			padding-left: 20px;
+		}
+		li {
+			margin-bottom: 8px;
+		}
+		a {
+			color: var(--accent);
+			text-decoration: none;
+		}
+	</style>
+</head>
+<body>
+
+	<h1>Datenschutzerklärung</h1>
+	<div class="subtitle">App: <strong>QR-Code Manager</strong> (iOS, iPadOS &amp; watchOS) · Stand: Dezember 2026</div>
+
+	<h2>1. Grundsatz &amp; Verantwortlicher</h2>
+	<p>Der Schutz Ihrer Daten hat oberste Priorität. Die App <strong>QR-Code Manager</strong> ist so konzipiert, dass sie ohne Benutzerkonto, ohne Registrierung, ohne Analyse-Tools (Tracking) und ohne eigene Server-Infrastruktur auskommt.</p>
+	<p><strong>Verantwortlicher im Sinne der DSGVO:</strong><br>
+	Mathias Schrader<br>
+	Leipzig, Deutschland<br>
+	E-Mail: <a href="mailto:schrader.mathias@icloud.com">Mathias Schrader</a></p>
+
+	<h2>2. Lokale Datenspeicherung auf dem Gerät</h2>
+	<p>Alle von Ihnen erzeugten QR-Codes, 1D-Barcodes, Vorlagen-Eingaben, Archiv-Einträge sowie Ihre App-Einstellungen werden <strong>ausschließlich lokal</strong> im geschützten Speicher Ihres Geräts abgelegt. Es findet keinerlei Übertragung dieser Inhalte an den Entwickler statt.</p>
+	<p>Sofern Sie eine gekoppelte Apple Watch nutzen und die Synchronisation aktivieren, werden ausgewählte Codes ausschließlich über die verschlüsselte Direktverbindung von Apple (<em>WatchConnectivity</em>) an Ihre eigene Apple Watch übertragen.</p>
+
+	<h2>3. Geräteberechtigungen (Kamera, Fotomediathek, Face ID)</h2>
+	<ul>
+		<li><strong>Kamera:</strong> Der Zugriff auf die Kamera erfolgt ausschließlich auf Ihre aktive Anforderung hin, um QR-Codes und Barcodes in Echtzeit zu erfassen. Das Kamerabild wird nur lokal auf dem Gerät ausgewertet und weder gespeichert noch übertragen.</li>
+		<li><strong>Fotomediathek:</strong> Der Zugriff dient ausschließlich dazu, erzeugte Code-Grafiken auf Ihren Wunsch hin als Bild zu speichern oder bestehende Fotos zum Auslesen eines QR-Codes auszuwählen.</li>
+		<li><strong>Face ID / Touch ID:</strong> Sofern genutzt, erfolgt die biometrische Prüfung vollständig lokal über das Betriebssystem von Apple (<em>LocalAuthentication</em>). Biometrische Daten verlassen Ihr Gerät zu keinem Zeitpunkt.</li>
+	</ul>
+
+	<h2>4. Optionaler Abruf von EAN-Produktinformationen</h2>
+	<p>Beim Scannen gültiger EAN-13- oder EAN-8-Barcodes bietet die App die Möglichkeit, Produktinformationen (wie Produktname, Marke, Kategorie und Produktbild) abzurufen. Dieser Abruf erfolgt ausschließlich auf Ihren aktiven Wunsch hin (bzw. nur dann, wenn Sie eine automatische Abfrage in den Einstellungen ausdrücklich aktiviert haben) und lässt sich in den Einstellungen vollständig deaktivieren.</p>
+	<p>Hierbei wird ausschließlich die gescannte EAN-Nummer per verschlüsselter HTTPS-Verbindung an folgende öffentliche Produktdatenbanken übermittelt:</p>
+	<ul>
+		<li><strong>Open Food Facts</strong> (<a href="https://openfoodfacts.org" target="_blank" rel="noopener">world.openfoodfacts.org</a>)</li>
+		<li><strong>Open Beauty Facts</strong> (<a href="https://openbeautyfacts.org" target="_blank" rel="noopener">world.openbeautyfacts.org</a>)</li>
+		<li><strong>Open Library</strong> (<a href="https://openlibrary.org" target="_blank" rel="noopener">openlibrary.org</a>)</li>
+		<li><strong>UPCitemdb</strong> (<a href="https://upcitemdb.com" target="_blank" rel="noopener">upcitemdb.com</a>)</li>
+	</ul>
+	<p>Dabei wird technisch bedingt Ihre IP-Adresse an den jeweiligen Datenbank-Anbieter übertragen. Es werden keine persönlichen Daten, Geräteinformationen oder Standortdaten mitgesendet.</p>
+
+	<h2>5. Ihre Rechte</h2>
+	<p>Da wir selbst keine personenbezogenen Daten auf eigenen Servern speichern, haben Sie jederzeit die vollständige Kontrolle über Ihre lokal gespeicherten Daten. Sie können einzelne Einträge direkt in der App löschen oder durch Deinstallation der App sämtliche lokal gespeicherten Daten restlos entfernen. Bei Fragen zum Datenschutz erreichen Sie uns jederzeit unter <a href="mailto:schrader.mathias@icloud.com">Mathias Schrader</a>.</p>
+
+</body>
+</html>
