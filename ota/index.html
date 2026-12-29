@@ -6,13 +6,11 @@
 <title>QR-Code Manager – OTA Installation</title>
 <style>
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html, body {
-	height: 100%;
+body {
+	min-height: 100vh;
 	font-family: -apple-system, BlinkMacSystemFont, sans-serif;
 	background: #1c1c1e;
 	color: #f5f5f7;
-}
-body {
 	display: flex;
 	align-items: center;
 	justify-content: center;
@@ -24,7 +22,7 @@ body {
 	border-radius: 20px;
 	box-shadow: 0 12px 32px rgba(0,0,0,0.4);
 	text-align: center;
-	max-width: 360px;
+	max-width: 380px;
 	width: 100%;
 }
 h1 { font-size: 22px; margin-bottom: 6px; }
@@ -54,17 +52,51 @@ a.btn {
 	font-size: 16px;
 }
 .hint { color: #8e8e93; font-size: 12px; margin-top: 14px; line-height: 1.4; }
+.archive {
+	margin-top: 24px;
+	padding-top: 18px;
+	border-top: 1px solid #3a3a3c;
+	text-align: left;
+}
+.archive h2 { font-size: 13px; color: #aeaeb2; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 10px; }
+.archive ul { list-style: none; }
+.archive li {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 8px 0;
+	border-bottom: 1px solid #3a3a3c;
+	font-size: 14px;
+}
+.archive li:last-child { border-bottom: none; }
+.badge {
+	background: #30d158;
+	color: #000000;
+	font-size: 11px;
+	font-weight: 700;
+	padding: 2px 6px;
+	border-radius: 6px;
+	margin-left: 6px;
+}
+.ver-link { color: #0a84ff; text-decoration: none; font-weight: 600; }
 </style>
 </head>
 <body>
 <div class="card">
 	<h1>QR-Code Manager</h1>
-	<p class="meta">Version 1.0.70 · Over-the-Air</p>
+	<p class="meta">Aktuelle Version 1.0.81 · Over-the-Air</p>
 	<div class="qr-wrap">
-		<img src="qrcode_1.0.70.png" alt="Installations-QR-Code">
+		<img src="latest/qr.png" alt="Installations-QR-Code">
 	</div>
-	<a class="btn" href="itms-services://?action=download-manifest&url=https://Fletter75.github.io/qr-code-manager/ota/manifest.plist">Auf iPhone installieren</a>
-	<p class="hint">QR-Code mit der iPhone-Kamera scannen oder diese Seite direkt in Safari auf einem registrierten Testgerät öffnen.</p>
+	<a class="btn" href="itms-services://?action=download-manifest&url=https://Fletter75.github.io/qr-code-manager/ota/latest/manifest.plist">Aktuelle Version installieren</a>
+	<p class="hint">QR-Code mit der iPhone-Kamera scannen (zeigt dauerhaft auf die neueste Version) oder unten eine bestimmte Version wählen.</p>
+	<div class="archive">
+		<h2>Verfügbare Versionen</h2>
+		<ul>
+<li><span>Version 1.0.81 <span class="badge">Aktuell</span></span><a class="ver-link" href="itms-services://?action=download-manifest&url=https://Fletter75.github.io/qr-code-manager/ota/versions/1.0.81/manifest.plist">Installieren</a></li>
+<li><span>Version 1.0.70 </span><a class="ver-link" href="itms-services://?action=download-manifest&url=https://Fletter75.github.io/qr-code-manager/ota/versions/1.0.70/manifest.plist">Installieren</a></li>
+		</ul>
+	</div>
 </div>
 </body>
 </html>
