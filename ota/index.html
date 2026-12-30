@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QR-Code Manager – OTA Installation</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+	min-height: 100vh;
+	font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+	background: #1c1c1e;
+	color: #f5f5f7;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 24px;
+}
+.card {
+	background: #2c2c2e;
+	padding: 32px 28px;
+	border-radius: 20px;
+	box-shadow: 0 12px 32px rgba(0,0,0,0.4);
+	text-align: center;
+	max-width: 380px;
+	width: 100%;
+}
+h1 { font-size: 22px; margin-bottom: 6px; }
+.meta { color: #aeaeb2; font-size: 14px; margin-bottom: 20px; }
+.qr-wrap {
+	background: #000000;
+	padding: 20px;
+	border: 1px solid #3a3a3c;
+	border-radius: 16px;
+	display: inline-block;
+	margin-bottom: 20px;
+}
+.qr-wrap img {
+	display: block;
+	width: 210px;
+	height: 210px;
+	image-rendering: pixelated;
+}
+a.btn {
+	display: block;
+	padding: 14px 20px;
+	background: #0a84ff;
+	color: #ffffff;
+	text-decoration: none;
+	border-radius: 12px;
+	font-weight: 600;
+	font-size: 16px;
+}
+.hint { color: #8e8e93; font-size: 12px; margin-top: 14px; line-height: 1.4; }
+.archive {
+	margin-top: 24px;
+	padding-top: 18px;
+	border-top: 1px solid #3a3a3c;
+	text-align: left;
+}
+.archive h2 { font-size: 13px; color: #aeaeb2; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 10px; }
+.archive ul { list-style: none; }
+.archive li {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 8px 0;
+	border-bottom: 1px solid #3a3a3c;
+	font-size: 14px;
+}
+.archive li:last-child { border-bottom: none; }
+.badge {
+	background: #30d158;
+	color: #000000;
+	font-size: 11px;
+	font-weight: 700;
+	padding: 2px 6px;
+	border-radius: 6px;
+	margin-left: 6px;
+}
+.ver-link { color: #0a84ff; text-decoration: none; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="card">
+	<h1>QR-Code Manager</h1>
+	<p class="meta">Aktuelle Version 1.0.260 · Over-the-Air</p>
+	<div class="qr-wrap">
+		<img src="latest/qr.png" alt="Installations-QR-Code">
+	</div>
+	<a class="btn" href="itms-services://?action=download-manifest&url=https://Fletter75.github.io/qr-code-manager/ota/latest/manifest.plist">Aktuelle Version installieren</a>
+	<p class="hint">QR-Code mit der iPhone-Kamera scannen (zeigt dauerhaft auf die neueste Version) oder unten eine bestimmte Version wählen.</p>
+	<div class="archive">
+		<h2>Verfügbare Versionen</h2>
+		<ul>
+<li><span>Version 1.0.260 <span class="badge">Aktuell</span></span><a class="ver-link" href="itms-services://?action=download-manifest&url=https://Fletter75.github.io/qr-code-manager/ota/versions/1.0.260/manifest.plist">Installieren</a></li>
+<li><span>Version 1.0.81 </span><a class="ver-link" href="itms-services://?action=download-manifest&url=https://Fletter75.github.io/qr-code-manager/ota/versions/1.0.81/manifest.plist">Installieren</a></li>
+<li><span>Version 1.0.70 </span><a class="ver-link" href="itms-services://?action=download-manifest&url=https://Fletter75.github.io/qr-code-manager/ota/versions/1.0.70/manifest.plist">Installieren</a></li>
+		</ul>
+	</div>
+</div>
+</body>
+</html>
